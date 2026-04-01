@@ -1,0 +1,28 @@
+:root {
+  --color-06: #fdfdfd;
+  --color-05: #f4f4f4;
+  --color-04: #dadada;
+  --color-03: #9c9c9c;
+  --color-02: #595959;
+  --color-01: #161616;
+  --color-accent: #22a0bc;
+
+  --font-title-size: 24px;
+  --font-headline-size: 20px;
+  --font-text1-size: 18px;
+  --font-text2-size: 16px;
+  --font-caption-size: 14px;
+
+  --font-semibold-weight: 600;
+  --font-medium-weight: 500;
+}
+
+@media (max-width: 376px) {
+  :root {
+    --font-title-size: 24px;
+    --font-headline-size: 18px;
+    --font-text1-size: 16px;
+    --font-text2-size: 14px;
+    --font-caption-size: 10px;
+  }
+}

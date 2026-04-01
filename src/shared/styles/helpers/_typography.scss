@@ -1,0 +1,39 @@
+@mixin title {
+  font-size: var(--font-title-size);
+  font-weight: var(--font-semibold-weight);
+}
+
+@mixin headline {
+  font-size: var(--font-headline-size);
+  font-weight: var(--font-semibold-weight);
+}
+
+@mixin text1-semibold {
+  font-size: var(--font-text1-size);
+  font-weight: var(--font-semibold-weight);
+}
+
+@mixin text1-medium {
+  font-size: var(--font-text1-size);
+  font-weight: var(--font-medium-weight);
+}
+
+@mixin text2-semibold {
+  font-size: var(--font-text2-size);
+  font-weight: var(--font-semibold-weight);
+}
+
+@mixin text2-medium {
+  font-size: var(--font-text2-size);
+  font-weight: var(--font-medium-weight);
+}
+
+@mixin caption-semibold {
+  font-size: var(--font-caption-size);
+  font-weight: var(--font-semibold-weight);
+}
+
+@mixin caption-medium {
+  font-size: var(--font-caption-size);
+  font-weight: var(--font-medium-weight);
+}
