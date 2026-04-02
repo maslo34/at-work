@@ -17,10 +17,7 @@ export interface Company {
   bs: string;
 }
 
-export interface UserUIState {
-  isArchived: boolean;
-  isHidden: boolean;
-}
+export type UserStatus = "active" | "archived" | "hidden";
 
 export interface UserDTO {
   id: number;
@@ -34,5 +31,5 @@ export interface UserDTO {
 }
 
 export interface UserBM extends UserDTO {
-  uiState?: UserUIState;
+  status: UserStatus;
 }

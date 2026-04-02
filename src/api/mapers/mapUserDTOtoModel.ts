@@ -24,7 +24,7 @@ export const mapSingleUserDTOtoBM = (dto: UserDTO): UserBM => {
       catchPhrase: dto.company.catchPhrase,
       bs: dto.company.bs,
     },
-    uiState: { isArchived: false, isHidden: false },
+    status: "active",
   };
 };
 

@@ -13,13 +13,15 @@ export const usersApi = {
     if (!response.ok) {
       throw new Error("Failed to fetch users");
     }
-    return mapUsersDTOtoBM(response.json());
+    const data: UserDTO[] = await response.json();
+    return mapUsersDTOtoBM(data);
   },
   getUserById: async (id: number): Promise<UserBM> => {
     const response = await fetch(`${API_BASE_URL}/users/${id}`);
     if (!response.ok) {
       throw new Error(`Failed to fetch user with id ${id}`);
     }
-    return mapSingleUserDTOtoBM(response.json());
+    const data: UserDTO = await response.json();
+    return mapSingleUserDTOtoBM(data);
   },
 };
