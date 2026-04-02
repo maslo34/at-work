@@ -1,0 +1,33 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  @include md {
+    width: 420px;
+  }
+}
+
+.label {
+  @include text1-semibold;
+  color: var(--color-01);
+}
+
+.input {
+  height: 42px;
+  padding: 11.5px;
+  border: 2px solid var(--color-04);
+  border-radius: var(--radius-4xl);
+  @include text2-medium;
+  transition: all 0.2s ease;
+  width: 100%;
+
+  &.error {
+    border-color: #dc3545;
+  }
+}
+
+.errorMessage {
+  @include caption-medium;
+  color: #dc3545;
+}

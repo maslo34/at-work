@@ -1,0 +1,96 @@
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.trigger {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  width: 24px;
+  height: 24px;
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background-color: var(--var-color-05);
+  }
+}
+
+.dots {
+  font-size: 6px;
+  font-weight: 600;
+  transform: rotate(90deg);
+  color: var(--var-color-03);
+  line-height: 1;
+  &:hover {
+    color: var(--color-accent);
+  }
+  &:active {
+    color: var(--color-02);
+  }
+
+  @include md {
+    font-size: 10px;
+  }
+}
+
+.menu {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  min-width: 160px;
+  padding: 8px;
+  background-color: var(--color-06);
+  border: 1px solid var(--color-04);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  list-style: none;
+
+  &.left {
+    right: auto;
+    left: 0;
+  }
+
+  &.right {
+    right: 0;
+    left: auto;
+  }
+
+  @include lg {
+    width: 200px;
+  }
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 8px 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  @include text2-medium;
+  color: var(--var-color-02);
+  transition: background-color 0.2s ease;
+
+  &.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  width: 20px;
+  height: 20px;
+}
+
+.label {
+  flex: 1;
+  text-align: left;
+}

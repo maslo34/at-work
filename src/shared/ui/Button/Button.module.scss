@@ -1,0 +1,17 @@
+.button {
+  cursor: pointer;
+  border-radius: var(--radius-4xl);
+
+  height: 44px;
+  @include text2-semibold;
+  border: none;
+
+  @include sm {
+    height: 46px;
+  }
+}
+
+.default {
+  color: var(--color-06);
+  background-color: var(--color-01);
+}

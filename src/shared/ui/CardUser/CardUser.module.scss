@@ -1,0 +1,84 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  padding: 16px;
+  border-radius: var(--radius-xl);
+  background-color: var(--color-06);
+
+  width: 162px;
+  height: 242px;
+
+  @include md {
+    flex-direction: row;
+    width: auto;
+    height: auto;
+    padding: 24px;
+  }
+
+  @include md {
+    gap: 20px;
+  }
+}
+.imageWrapper {
+  width: 130px;
+  height: 120px;
+  flex-shrink: 0;
+
+  @include md {
+    width: 112px;
+  }
+}
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  &.imageArchived {
+    filter: grayscale(100%);
+  }
+}
+
+.information {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.infoBlok {
+  display: flex;
+
+  justify-content: space-between;
+}
+
+.userInfo {
+  overflow: hidden;
+}
+
+.username {
+  @include headline;
+  color: var(--color-accent);
+
+  &.usernameArchived {
+    color: var(--color-02);
+  }
+}
+
+.company {
+  @include text2-semibold;
+  color: var(--color-02);
+  &.companyArchived {
+    color: var(--color-03);
+  }
+}
+
+.address {
+  @include caption-semibold;
+  color: var(--color-03);
+  &.addressArchived {
+    color: var(--color-04);
+  }
+}
