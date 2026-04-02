@@ -1,0 +1,124 @@
+.container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  @include xl {
+    display: grid;
+    grid-template-columns: 360px 1fr;
+    gap: 40px;
+  }
+}
+
+.buttonBackf {
+  display: flex;
+  gap: 8px;
+  height: 68px;
+  padding-block: 20.5px;
+}
+
+.modalContent {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+}
+
+.textModal {
+  @include headline;
+}
+
+.statusCheckBox {
+  padding: 12px;
+}
+
+.settingBlok {
+  background-color: var(--color-06);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  border-radius: var(--radius-xl);
+  @include md {
+    flex-direction: row;
+    padding: 40px;
+    gap: 40px;
+  }
+  @include xl {
+    flex-direction: column;
+  }
+}
+
+.fotoUser {
+  border-radius: var(--radius-xl);
+  width: 100%;
+  height: 187px;
+  object-fit: cover;
+  @include md {
+    height: 195px;
+    width: 360px;
+  }
+  @include xl {
+    height: 485px;
+    width: 280px;
+  }
+}
+
+.settingList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  padding-block: 8px;
+  @include md {
+    padding-block: 12px;
+    gap: 24px;
+  }
+}
+
+.settingElem {
+  @include text2-medium;
+  border-bottom: 1px solid var(--color-03);
+}
+.active {
+  color: var(--color-01);
+}
+.nActive {
+  color: var(--color-03);
+}
+
+.form {
+  background-color: var(--color-06);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border-radius: var(--radius-xl);
+  @include md {
+    padding: 40px;
+    gap: 24px;
+    width: 100%;
+  }
+}
+
+.fields {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  @include md {
+    gap: 24px;
+  }
+}
+
+.title {
+  @include title;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--color-04);
+}
+
+.saveBtn {
+  width: 100%;
+  @include md {
+    width: 170px;
+  }
+}

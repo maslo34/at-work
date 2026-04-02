@@ -10,7 +10,7 @@ export default defineConfig({
         additionalData: `
           @use "@/shared/styles/variables" as *;
           @use "@/shared/styles/helpers/typography" as *;
-          @use "@/shared/styles/helpers/reset" as *;
+          @use "@/shared/styles/helpers/media" as *;
         `,
       },
     },

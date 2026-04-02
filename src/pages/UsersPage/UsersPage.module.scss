@@ -1,0 +1,42 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+
+  @include lg {
+    gap: 40px;
+  }
+}
+
+.blok {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  @include lg {
+    gap: 28px;
+  }
+}
+
+.title {
+  @include title;
+  height: 49px;
+  border-bottom: 1px solid var(--color-01);
+  line-height: 49px;
+}
+
+.cardList {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+
+  @include md {
+  }
+
+  @include xl {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  @include xxl {
+    row-gap: 32px;
+    column-gap: 40px;
+  }
+}
