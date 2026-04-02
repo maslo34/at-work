@@ -15,9 +15,19 @@
 
   --font-semibold-weight: 600;
   --font-medium-weight: 500;
+
+  --radius-none: 0;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 24px;
+  --radius-3xl: 32px;
+  --radius-4xl: 50px;
+  --radius-full: 9999px;
 }
 
-@media (max-width: 376px) {
+@media (max-width: 768px) {
   :root {
     --font-title-size: 24px;
     --font-headline-size: 18px;
